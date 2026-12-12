@@ -1,0 +1,50 @@
+[
+  {
+    "id": "INC0001",
+    "titre": "Impossible de valider les commandes",
+    "description": "depuis ce matin le bouton valider tourne dans le vide, urgent les magasins attendent",
+    "service": "commandes-api",
+    "priorite": "P1",
+    "date_ouverture": "2026-12-08T09:42:00"
+  },
+  {
+    "id": "INC0002",
+    "titre": "Pas de suivi des expéditions",
+    "description": "les numéros de suivi ne remontent plus pour TransExpress, les clients appellent",
+    "service": "transport-api",
+    "priorite": "P2",
+    "date_ouverture": "2026-12-08T11:15:00"
+  },
+  {
+    "id": "INC0003",
+    "titre": "Réappro entrepôt bloqué",
+    "description": "le calcul de réappro de l'entrepôt de Lesquin plante, aucune proposition générée",
+    "service": "reappro-entrepot",
+    "priorite": "P2",
+    "date_ouverture": "2026-12-08T14:05:00"
+  },
+  {
+    "id": "INC0004",
+    "titre": "Prévisions pas à jour",
+    "description": "les prévisions de ventes affichent les chiffres d'hier, rien de nouveau aujourd'hui",
+    "service": "prevision-ventes",
+    "priorite": "P3",
+    "date_ouverture": "2026-12-08T16:30:00"
+  },
+  {
+    "id": "INC0005",
+    "titre": "Étiquettes transport très lentes",
+    "description": "l'impression des étiquettes prend 2 minutes au lieu de 5 secondes, ça marche mais c'est lent",
+    "service": "transport-api",
+    "priorite": "P4",
+    "date_ouverture": "2026-12-09T10:20:00"
+  },
+  {
+    "id": "INC0006",
+    "titre": "Propositions de réappro en double",
+    "description": "on a reçu deux fois les mêmes propositions de réappro ce matin, risque de commander en double",
+    "service": "reappro-entrepot",
+    "priorite": "P3",
+    "date_ouverture": "2026-12-09T08:10:00"
+  }
+]

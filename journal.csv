@@ -1,0 +1,4 @@
+horodatage,ticket,action,detail
+2026-12-10T19:22:07,INC0001,debut_diagnostic,
+2026-12-10T19:22:13,INC0001,diagnostic_propose,5.4 s
+2026-12-10T19:23:00,INC0001,correctif_refuse,j'ai dit oui et pas non

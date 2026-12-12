@@ -1,0 +1,31 @@
+timestamp,service,niveau,message
+2026-12-08T09:25:10,commandes-api,INFO,Démarrage du service commandes-api v2.4.1
+2026-12-08T09:28:44,commandes-api,INFO,DB connection ok user=svc_commandes password=Sup3rS3cret!
+2026-12-08T09:33:02,commandes-api,WARN,DB connection pool usage 90% (45/50)
+2026-12-08T09:36:47,commandes-api,ERROR,DB connection pool exhausted (50/50) - request timed out after 30s
+2026-12-08T09:38:15,commandes-api,ERROR,POST /orders/validate failed: no available DB connection
+2026-12-08T09:40:51,commandes-api,ERROR,DB connection pool exhausted (50/50) - 127 requests waiting
+2026-12-08T10:55:30,transport-api,INFO,Appel API TransExpress /tracking OK (210 ms)
+2026-12-08T11:02:12,transport-api,WARN,Appel API TransExpress /tracking lent (8500 ms)
+2026-12-08T11:06:40,transport-api,ERROR,Timeout API TransExpress /tracking after 30000 ms
+2026-12-08T11:09:05,transport-api,ERROR,Timeout API TransExpress /tracking after 30000 ms - retry 3/3 failed
+2026-12-08T11:12:30,transport-api,INFO,Appel API GeoFret /tracking OK (180 ms)
+2026-12-08T13:40:00,reappro-entrepot,INFO,Lancement du calcul de réappro entrepôt Lesquin
+2026-12-08T13:52:18,reappro-entrepot,WARN,Disk usage /data 95%
+2026-12-08T13:58:41,reappro-entrepot,ERROR,No space left on device: cannot write /data/tmp/reappro_lesquin.parquet
+2026-12-08T13:58:42,reappro-entrepot,ERROR,Calcul de réappro Lesquin interrompu
+2026-12-08T15:00:00,commandes-api,INFO,Lancement du job export_ventes_quotidien
+2026-12-08T15:00:07,commandes-api,ERROR,Job export_ventes_quotidien failed: schema mismatch on column 'quantite' (expected int got string)
+2026-12-08T15:30:00,prevision-ventes,INFO,Lancement du calcul des prévisions
+2026-12-08T15:30:04,prevision-ventes,WARN,No new input file from export_ventes_quotidien - using data from 2026-12-07
+2026-12-08T15:45:12,prevision-ventes,INFO,Calcul des prévisions terminé (données du 2026-12-07)
+2026-12-09T05:00:00,reappro-entrepot,INFO,Lancement du job propositions_reappro
+2026-12-09T05:20:00,reappro-entrepot,WARN,Job propositions_reappro still running after 20 min - scheduler retry triggered
+2026-12-09T05:20:01,reappro-entrepot,INFO,Lancement du job propositions_reappro
+2026-12-09T05:34:10,reappro-entrepot,INFO,Job propositions_reappro terminé - 1240 propositions envoyées
+2026-12-09T05:41:55,reappro-entrepot,INFO,Job propositions_reappro terminé - 1240 propositions envoyées
+2026-12-09T09:45:00,transport-api,WARN,Appel API TransExpress /labels rate limited (HTTP 429) - waiting 60s before retry
+2026-12-09T09:58:30,transport-api,WARN,Appel API TransExpress /labels rate limited (HTTP 429) - waiting 60s before retry
+2026-12-09T10:05:12,transport-api,WARN,Quota TransExpress /labels: 1000/1000 requests per hour reached
+2026-12-09T10:15:00,transport-api,INFO,Génération étiquette OK (118000 ms)
+2026-12-09T10:30:00,prevision-ventes,INFO,Health check OK
