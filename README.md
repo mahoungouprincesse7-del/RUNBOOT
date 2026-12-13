@@ -78,11 +78,19 @@ python agent.py INC0004
 python valider.py INC0001
 python mesure.py
 ```
+## Consulter un ticket avec Streamlit
+
+Depuis la racine du projet, avec l’environnement virtuel activé, lance ces commandes pour utiliser l’interface seule :
+
+```bash
+python -m pip install streamlit pandas
+python -m streamlit run app.py
+```
+
+Dans le navigateur, saisis `INC0001` et appuie sur Entrée pour afficher la fiche du ticket. Essaie `INC9999` pour vérifier que l’application signale un ticket introuvable.
 
 ## 🚀 Perspectives
 
-Connecteurs vers ServiceNow et Datadog, recherche sémantique (RAG) dans le runbook, interface Streamlit et évaluation sur des incidents réels.
-
----
+Connecteurs vers ServiceNow et Datadog, recherche sémantique (RAG) dans le runbook et évaluation sur des incidents réels.
 
 👩‍💻 **Princesse Mahoungou** — M1 Modélisation des données, Université de Lille · [LinkedIn](https://www.linkedin.com/in/mahoungou-princesse-74509a2a0)
